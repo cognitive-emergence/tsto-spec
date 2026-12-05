@@ -3,9 +3,7 @@ message: "If you use or implement TSTO/00 or JEP-TSTO Binding/00, please cite th
 title: "TSTO/00: Target State Transition Object Specification and JEP-TSTO Binding/00"
 type: generic
 authors:
-  - family-names: "Wang"
-    given-names: "Yuqiang"
-    affiliation: "Cognitive Emergence"
+  - name: "Cognitive Emergence"
 version: "00"
 date-released: 2026-08-03
 license: CC-BY-4.0
